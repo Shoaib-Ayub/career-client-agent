@@ -1,6 +1,6 @@
 {
-  "last_run_time": "2026-12-02T05:34:33.857252Z",
-  "total_jobs": 11,
+  "last_run_time": "2026-12-02T16:33:31.061347Z",
+  "total_jobs": 13,
   "total_scholarships": 7,
   "total_government_jobs": 1,
   "total_client_leads": 5,
@@ -25,6 +25,7 @@
     "Punjab Health Department",
     "Punjab Jobs Portal",
     "Punjab Police",
+    "TechJuice Jobs",
     "Truelancer",
     "WAPDA Careers",
     "Wellfound"
@@ -199,6 +200,12 @@
       "cache_snapshot_path": ""
     },
     {
+      "source_name": "TechJuice Jobs",
+      "status": "failed",
+      "failure_reason": "TechJuice Jobs request failed: <urlopen error _ssl.c:1000: The handshake operation timed out>",
+      "fallback_used": false
+    },
+    {
       "source_name": "Truelancer",
       "status": "failed",
       "failure_reason": "Truelancer request failed: HTTP 429",
@@ -236,7 +243,7 @@
   "government_jobs_snapshot_health": {
     "ASF Careers": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -244,7 +251,7 @@
     },
     "FBR Careers": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -252,7 +259,7 @@
     },
     "FIA Careers": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -276,7 +283,7 @@
     },
     "Government College University Lahore": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -284,7 +291,7 @@
     },
     "Higher Education Commission": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -293,7 +300,7 @@
     "Ministry of IT & Telecom": {
       "snapshot_exists": true,
       "snapshot_generated_at": "2026-11-05T01:15:48.917704Z",
-      "snapshot_age_hours": 652.33,
+      "snapshot_age_hours": 663.34,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
       "snapshot_path": "/home/runner/work/career-client-agent/career-client-agent/backend_agent/data/cache/government_jobs/ministry_of_it_telecom_verified.json"
@@ -301,7 +308,7 @@
     "NAB Careers": {
       "snapshot_exists": true,
       "snapshot_generated_at": "2026-10-23T23:44:47.499755Z",
-      "snapshot_age_hours": 941.85,
+      "snapshot_age_hours": 952.86,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
       "snapshot_path": "/home/runner/work/career-client-agent/career-client-agent/backend_agent/data/cache/government_jobs/nab_careers_verified.json"
@@ -309,14 +316,14 @@
     "NADRA Careers": {
       "snapshot_exists": true,
       "snapshot_generated_at": "2026-11-28T03:04:03.820722Z",
-      "snapshot_age_hours": 98.53,
+      "snapshot_age_hours": 109.54,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
       "snapshot_path": "/home/runner/work/career-client-agent/career-client-agent/backend_agent/data/cache/government_jobs/nadra_careers_verified.json"
     },
     "NTS": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -325,7 +332,7 @@
     "National Highways & Motorway Police": {
       "snapshot_exists": true,
       "snapshot_generated_at": "2026-11-28T03:04:03.820722Z",
-      "snapshot_age_hours": 98.53,
+      "snapshot_age_hours": 109.54,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
       "snapshot_path": "/home/runner/work/career-client-agent/career-client-agent/backend_agent/data/cache/government_jobs/national_highways_motorway_police_verified.json"
@@ -333,14 +340,14 @@
     "National Job Portal Pakistan": {
       "snapshot_exists": true,
       "snapshot_generated_at": "2026-11-05T01:15:48.917704Z",
-      "snapshot_age_hours": 652.33,
+      "snapshot_age_hours": 663.34,
       "snapshot_record_count": 6,
       "snapshot_health": "stale",
       "snapshot_path": "/home/runner/work/career-client-agent/career-client-agent/backend_agent/data/cache/government_jobs/njp_verified.json"
     },
     "OTS": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -348,7 +355,7 @@
     },
     "PITB Careers": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -364,7 +371,7 @@
     },
     "PTS": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -373,7 +380,7 @@
     "Pakistan Air Force": {
       "snapshot_exists": true,
       "snapshot_generated_at": "2026-06-25T06:42:30.345451Z",
-      "snapshot_age_hours": 3838.89,
+      "snapshot_age_hours": 3849.9,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
       "snapshot_path": "/home/runner/work/career-client-agent/career-client-agent/backend_agent/data/cache/government_jobs/pakistan_air_force_verified.json"
@@ -396,7 +403,7 @@
     },
     "Pakistan Jobs Bank": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 1,
       "snapshot_health": "fresh",
@@ -405,7 +412,7 @@
     "Pakistan Navy": {
       "snapshot_exists": true,
       "snapshot_generated_at": "2026-06-25T06:42:30.345451Z",
-      "snapshot_age_hours": 3838.89,
+      "snapshot_age_hours": 3849.9,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
       "snapshot_path": "/home/runner/work/career-client-agent/career-client-agent/backend_agent/data/cache/government_jobs/pakistan_navy_verified.json"
@@ -413,14 +420,14 @@
     "Pakistan Railways": {
       "snapshot_exists": true,
       "snapshot_generated_at": "2026-11-28T03:04:03.820722Z",
-      "snapshot_age_hours": 98.53,
+      "snapshot_age_hours": 109.54,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
       "snapshot_path": "/home/runner/work/career-client-agent/career-client-agent/backend_agent/data/cache/government_jobs/pakistan_railways_verified.json"
     },
     "Pakistan Rangers": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -428,7 +435,7 @@
     },
     "Punjab Education Department": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -437,7 +444,7 @@
     "Punjab Health Department": {
       "snapshot_exists": true,
       "snapshot_generated_at": "2026-11-30T14:57:49.551893Z",
-      "snapshot_age_hours": 38.63,
+      "snapshot_age_hours": 49.64,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
       "snapshot_path": "/home/runner/work/career-client-agent/career-client-agent/backend_agent/data/cache/government_jobs/punjab_health_department_verified.json"
@@ -445,7 +452,7 @@
     "Punjab Jobs Portal": {
       "snapshot_exists": true,
       "snapshot_generated_at": "2026-06-25T06:42:30.345451Z",
-      "snapshot_age_hours": 3838.89,
+      "snapshot_age_hours": 3849.9,
       "snapshot_record_count": 70,
       "snapshot_health": "stale",
       "snapshot_path": "/home/runner/work/career-client-agent/career-client-agent/backend_agent/data/cache/government_jobs/punjab_jobs_portal_verified.json"
@@ -460,7 +467,7 @@
     },
     "STS": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -468,7 +475,7 @@
     },
     "UET Lahore": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
@@ -476,7 +483,7 @@
     },
     "University of the Punjab": {
       "snapshot_exists": true,
-      "snapshot_generated_at": "2026-12-02T05:35:41.924503Z",
+      "snapshot_generated_at": "2026-12-02T16:36:15.349317Z",
       "snapshot_age_hours": 0.0,
       "snapshot_record_count": 0,
       "snapshot_health": "empty",
