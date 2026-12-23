@@ -29,7 +29,7 @@
     "daily_limit": 10,
     "is_active": true,
     "created_at": "2026-06-19",
-    "last_run_at": "2026-12-23T00:58:51.676898+00:00"
+    "last_run_at": "2026-12-23T11:12:57.127372+00:00"
   },
   {
     "id": "default_visa_jobs",
@@ -54,7 +54,7 @@
     "daily_limit": 5,
     "is_active": true,
     "created_at": "2026-06-19",
-    "last_run_at": "2026-12-23T00:59:09.397735+00:00"
+    "last_run_at": "2026-12-23T11:13:14.522308+00:00"
   },
   {
     "id": "default_ms_scholarships",
@@ -75,7 +75,7 @@
     "daily_limit": 10,
     "is_active": true,
     "created_at": "2026-06-19",
-    "last_run_at": "2026-12-23T00:59:09.924444+00:00"
+    "last_run_at": "2026-12-23T11:13:15.003567+00:00"
   },
   {
     "id": "default_government_jobs",
@@ -124,7 +124,7 @@
     "daily_limit": 200,
     "is_active": true,
     "created_at": "2026-06-19",
-    "last_run_at": "2026-12-23T00:59:42.115506+00:00"
+    "last_run_at": "2026-12-23T11:13:46.881648+00:00"
   },
   {
     "id": "default_client_leads",
@@ -157,6 +157,6 @@
     "daily_limit": 5,
     "is_active": true,
     "created_at": "2026-06-19",
-    "last_run_at": "2026-12-23T00:59:45.379337+00:00"
+    "last_run_at": "2026-12-23T11:13:49.366736+00:00"
   }
 ]
